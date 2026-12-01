@@ -1,0 +1,6 @@
+Generated with the built-in image generation tool.
+Asset: assets/ganesha-emblem.png
+Purpose: cover and hero invocation, matching the invitation's painted floral design.
+
+Generation prompt:
+Create one exquisite small Lord Ganesha illustration for the top of a luxury traditional Indian wedding invitation. Asset: isolated transparent-background emblem, nearly square. Seated, serene and benevolent elephant-headed Lord Ganesha with recognizable large ears, gently curved trunk, a delicate crown and a modest lotus pedestal. Four arms, graceful traditional pose, one palm in blessing, another holding a small modak. Refined hand-painted Indian miniature / antique gold-ink illustration, fine warm-gold contours, restrained pale-ivory highlights and softly shaded antique-gold infill, tiny muted dusty-rose details. The invitation has deep emerald (#0b2e23), champagne gold (#d4b272), ivory (#f2dfb7), painted lotus flowers and peacocks. It must feel sacred, graceful, detailed but legible when displayed at 90–120px tall. Balanced centered silhouette, generous but modest transparent margin. No text, no letters, no watermark, no square background, no scene, no other figures, no photorealism, no neon, no glossy 3D. Real transparent alpha background.

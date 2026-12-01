@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priyanka and Shiva//Wedding Invitation//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:प्रियंका एवं शिवा का शु
+ भ विवाह
+BEGIN:VEVENT
+UID:priyanka-shiva-20270125@wedding.local
+DTSTAMP:20261201T141418Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:प्रियंका एवं शिवा · हल्दी 
+ और संगीत
+DESCRIPTION:25 जनवरी 2027\, सोमवार\nहल्दी: 
+ प्रातः 10:00 बजे\nसंगीत: सायं 6:00 ब
+ जे\nसभी समय भारतीय मानक समय क
+ े अनुसार हैं।
+LOCATION:ब्लू माउंटेन कंट्री क्लब
+  एवं रिसॉर्ट\, सिलीगुड़ी\, पश्
+ चिम बंगाल
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:priyanka-shiva-20270126@wedding.local
+DTSTAMP:20261201T141418Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:प्रियंका एवं शिवा · शुभ वि
+ वाह
+DESCRIPTION:26 जनवरी 2027\, मंगलवार\nशुभ व
+ िवाह: सायं 7:00 बजे\nसमय भारतीय 
+ मानक समय के अनुसार है।
+LOCATION:ब्लू माउंटेन कंट्री क्लब
+  एवं रिसॉर्ट\, सिलीगुड़ी\, पश्
+ चिम बंगाल
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
