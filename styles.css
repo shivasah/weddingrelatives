@@ -581,3 +581,25 @@ body.hindi{font-family:var(--sans);font-size:16px;line-height:1.9}
 .hindi .mangal-invocation p{margin:0;color:#80503b;font:400 21px/2.05 'Tiro Devanagari Hindi',serif;letter-spacing:0;text-align:center}
 .hindi .mantra-verse{display:block}.hindi .mantra-half{display:inline-block;white-space:nowrap}
 @media(max-width:800px){.hindi .mangal-invocation{margin:20px auto 25px;padding:16px 0}.hindi .mangal-invocation p{font-size:18px;line-height:2}.hindi .mantra-half{display:block}}
+/* The original seal quietly invites a tap, with a lift, glint and gold ripple. */
+@media(prefers-reduced-motion:no-preference){
+ .hindi .entry:not(.opening):not(.closed) .seal{animation:seal-inviting-lift 3.8s ease-in-out infinite;will-change:transform}
+ .hindi .entry:not(.opening):not(.closed) .seal::before{animation:seal-inviting-shimmer 5.7s 1s ease-in-out infinite}
+ .hindi .entry:not(.opening):not(.closed) .seal::after{inset:-8px;border:1px solid #edd39b;animation:seal-inviting-ripple 3.8s .15s ease-out infinite}
+}
+@keyframes seal-inviting-lift{
+ 0%,100%{transform:translateY(0) rotate(0deg) scale(1)}
+ 45%{transform:translateY(-4px) rotate(-2deg) scale(1.06)}
+ 70%{transform:translateY(-1px) rotate(.6deg) scale(1.015)}
+}
+@keyframes seal-inviting-shimmer{
+ 0%,48%{background-position:160% 0;opacity:0}
+ 58%{opacity:.8}
+ 78%,100%{background-position:-60% 0;opacity:0}
+}
+@keyframes seal-inviting-ripple{
+ 0%{transform:scale(.98);opacity:0}
+ 15%{opacity:.65}
+ 76%,100%{transform:scale(1.48);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.hindi .entry .seal,.hindi .entry .seal::before,.hindi .entry .seal::after{animation:none!important;transform:none}.hindi .entry .seal::before,.hindi .entry .seal::after{opacity:0}}
