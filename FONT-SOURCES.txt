@@ -1,0 +1,17 @@
+English typography
+
+Libre Baskerville (regular and italic variable fonts)
+https://github.com/google/fonts/tree/main/ofl/librebaskerville
+Copyright: The Libre Baskerville Project Authors.
+License: SIL Open Font License 1.1, included in assets/librebaskerville-license.txt.
+
+Source Sans 3 (regular variable font)
+https://github.com/google/fonts/tree/main/ofl/sourcesans3
+Copyright: Adobe.
+License: SIL Open Font License 1.1, included in assets/sourcesans3-license.txt.
+
+Downloaded from the official Google Fonts repository and bundled locally.
+The invitation makes no font requests to Google or any external service.
+
+Cormorant Garamond remains on the opening couple names and P&S monogram.
+The approved Hindi font families are unchanged.

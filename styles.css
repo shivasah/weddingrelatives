@@ -603,3 +603,137 @@ body.hindi{font-family:var(--sans);font-size:16px;line-height:1.9}
  76%,100%{transform:scale(1.48);opacity:0}
 }
 @media(prefers-reduced-motion:reduce){.hindi .entry .seal,.hindi .entry .seal::before,.hindi .entry .seal::after{animation:none!important;transform:none}.hindi .entry .seal::before,.hindi .entry .seal::after{opacity:0}}
+/* Give the lamp's rings their own row; both blessing messages sit safely below. */
+.hindi .wish-stage{--diya-orbit:360px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:var(--diya-orbit) auto;justify-items:center;align-items:center;align-content:center;row-gap:24px;min-height:0;padding-top:15px;width:100%;overflow:clip}
+.hindi .diya-halo{grid-area:1/1;position:relative;left:auto;top:auto;transform:none;width:calc(var(--diya-orbit) - 30px);height:calc(var(--diya-orbit) - 30px)}
+.hindi .diya-button{grid-area:1/1;max-width:100%;margin:0}
+.hindi .blessing-message{grid-area:2/1;align-self:start;margin-top:0}
+@media(max-width:800px){.hindi .wish-stage{--diya-orbit:min(315px,calc(100vw - 44px));row-gap:22px}.hindi .diya-button>svg{max-width:100%}}
+
+/* A compact अA control sits alongside the navigation in both layouts. */
+.language-toggle{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:7px 13px;border:1px solid #cfb47c80;border-radius:5px;background:#153e30;color:#f0dfb8;font:500 14px/1.4 'Source Sans 3','Noto Sans Devanagari',sans-serif;cursor:pointer;white-space:nowrap}
+.language-toggle:hover{background:#24513e}.language-toggle:focus-visible{outline:2px solid #c29545;outline-offset:3px}
+.language-mark{display:block;flex-shrink:0;width:25px;height:22px}
+.language-label{font-family:'Source Sans 3','Noto Sans Devanagari',sans-serif;letter-spacing:0}
+.hindi .desktop-nav{align-items:center;gap:24px}
+.language-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.changing-language,.changing-language body{scroll-behavior:auto!important;overflow-anchor:none}
+.hindi .invite-letter{overflow:clip}
+/* Warm printed typography: a book serif, a real italic and quiet reading text. */
+html[lang=en]{--serif:'Libre Baskerville',Georgia,serif;--sans:'Source Sans 3',sans-serif}
+html[lang=en] .hindi .editorial{--display:'Libre Baskerville',Georgia,serif;--script:'Libre Baskerville',Georgia,serif;--sans:'Source Sans 3',sans-serif}
+html[lang=en] .hindi{font-size:18px;line-height:1.75;font-optical-sizing:auto}
+html[lang=en] .hindi h1,html[lang=en] .hindi h2,html[lang=en] .hindi h3{font-weight:400!important;line-height:1.25;letter-spacing:-.025em!important;text-wrap:balance}
+html[lang=en] .hindi .script-face{font-family:'Libre Baskerville',Georgia,serif!important;font-style:italic!important;font-size:23px;font-weight:400!important;line-height:1.55;letter-spacing:0!important;text-wrap:balance}
+html[lang=en] .hindi .family-panel h3,html[lang=en] .hindi .ceremony h3,html[lang=en] .hindi .hosts-grid h2{font-family:var(--serif)!important}
+html[lang=en] .hindi .person small,html[lang=en] .hindi .family-panel h3 small{font:400 15px/1.5 var(--sans);letter-spacing:.06em}
+html[lang=en] .hindi .entry-names{font-family:'Cormorant Garamond',serif;font-size:76px;gap:28px}
+html[lang=en] .hindi .person b{line-height:1.1}
+html[lang=en] .hindi h1{font-family:'Cormorant Garamond',serif!important;font-size:104px;gap:12px;margin:24px 0;letter-spacing:0!important}
+html[lang=en] .hindi h1 i,html[lang=en] .hindi .entry-names i{font-family:'Cormorant Garamond',serif;font-size:30px;font-style:italic;line-height:1.1}
+html[lang=en] .hindi .hero .eyebrow{font:500 14px/1.8 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#f2e5c5;width:250px;max-width:100%;margin-inline:auto;text-wrap:balance}
+html[lang=en] .hindi .hero-subtitle{font:italic 20px/1.65 var(--serif);max-width:360px;text-wrap:balance}
+html[lang=en] .hindi .entry-note{font:italic 18px/1.65 var(--serif)}
+html[lang=en] .hindi .hero-date>span,html[lang=en] .hindi .hero-location,html[lang=en] .hindi .entry-date{font-size:15px;letter-spacing:.05em}
+html[lang=en] .hindi .hero-date strong{font:400 42px/1.3 var(--serif)}
+html[lang=en] .hindi .letter-paper h2{font-size:48px;line-height:1.25}
+html[lang=en] .hindi .letter-greeting{font-size:23px;line-height:1.5}
+html[lang=en] .hindi .letter-body{font:400 18px/1.95 var(--serif);max-width:570px;margin:26px auto 30px;text-wrap:pretty}
+html[lang=en] .hindi .letter-body strong{font-weight:700}
+html[lang=en] .hindi .letter-body br{display:initial}
+html[lang=en] .hindi .letter-signature p{font:italic 22px/1.65 var(--serif)}
+html[lang=en] .hindi .letter-top{flex-wrap:wrap;row-gap:12px}
+html[lang=en] .hindi .letter-top span{font:500 13px/1.5 var(--sans);letter-spacing:.04em}
+html[lang=en] .hindi .family-heading h2,html[lang=en] .hindi .celebration-heading h2{font-size:48px;line-height:1.22}
+html[lang=en] .hindi .family-panel h3{font-size:35px;line-height:1.25;overflow-wrap:normal}
+html[lang=en] .hindi .family-panel dd{font-size:18px;line-height:1.85}
+html[lang=en] .hindi .family-role,html[lang=en] .hindi .family-panel dt{font:500 14px/1.6 var(--sans);letter-spacing:.04em}
+html[lang=en] .hindi .family-panel h3 small{margin-bottom:12px}
+html[lang=en] .hindi .countdown-intro h2{font-size:28px;line-height:1.35}
+html[lang=en] .hindi .countdown strong{font:400 58px/1.4 var(--serif)!important}
+html[lang=en] .hindi .countdown span{font-size:14px;letter-spacing:.07em}
+html[lang=en] .hindi .celebration-note p{font-size:18px;line-height:1.7}
+html[lang=en] .hindi .celebration-note>span:last-child{font-size:14px;letter-spacing:.05em}
+html[lang=en] .hindi .ceremony-script{font-size:24px;line-height:1.5;margin-bottom:10px}
+html[lang=en] .hindi .ceremony h3{font-size:54px;line-height:1.2;margin-bottom:24px}
+html[lang=en] .hindi .ceremony-day{font:400 62px/1.25 var(--serif)!important}
+html[lang=en] .hindi .ceremony .event-date{font:600 15px/1.6 var(--sans);letter-spacing:.04em}
+html[lang=en] .hindi .ceremony .event-time{font:500 26px/1.5 var(--sans)}
+html[lang=en] .hindi .event-time small{font:400 14px var(--sans);margin-left:5px}
+html[lang=en] .hindi .ceremony-description,html[lang=en] .hindi .ceremony-place,html[lang=en] .hindi .ceremony-dress p{font:400 17px/1.7 var(--sans)}
+html[lang=en] .hindi .ceremony-dress p>span{font:600 13px/1.6 var(--sans);letter-spacing:.1em;margin-bottom:6px}
+html[lang=en] .hindi .ceremony-image-label{font:italic 26px/1.4 var(--serif)}
+html[lang=en] .hindi .wish-copy h2,html[lang=en] .hindi .venue-info h2,html[lang=en] .hindi .guest-guide h2{font-size:46px;line-height:1.25}
+html[lang=en] .hindi .wish-copy>p:not(.script-face),html[lang=en] .hindi .venue-info>p:not(.script-face){font-size:18px;line-height:1.75}
+html[lang=en] .hindi .blessing-message{font:italic 21px/1.7 var(--serif);text-wrap:balance}
+html[lang=en] .hindi .diya-prompt{font:500 14px/1.6 var(--sans)}
+html[lang=en] .hindi .venue-info h3{font:400 28px/1.5 var(--serif)}
+html[lang=en] .hindi .faq summary{font:500 19px/1.6 var(--sans)}
+html[lang=en] .hindi .faq details p{font:400 17px/1.8 var(--sans)}
+html[lang=en] .hindi .hosts-grid h2{font-size:29px;line-height:1.4}
+html[lang=en] .hindi .hosts-grid p{font:400 18px/1.95 var(--sans)}
+html[lang=en] .hindi .hosts-grid p span{font-size:15px}
+html[lang=en] .hindi footer .closing-wish{font:italic 27px/1.6 var(--serif)}
+html[lang=en] .hindi .footer-couple{font:400 20px/1.6 var(--serif);text-wrap:balance}
+html[lang=en] .hindi .calendar-copy h2{font-size:29px;line-height:1.4}
+html[lang=en] .hindi .calendar-copy>p{font-size:17px}
+html[lang=en] .hindi .button,html[lang=en] .hindi .text-button{font:500 16px/1.6 var(--sans)}
+/* Sanskrit remains in the approved Devanagari face in either language. */
+.hindi [lang=sa]{font-family:'Tiro Devanagari Hindi',serif}
+@media(max-width:800px){
+ .hindi .mobile-nav .language-toggle{flex:1;min-width:0;align-self:stretch;flex-direction:column;gap:4px;padding:3px 0;border:0;border-radius:0;background:none;color:#7c8773;line-height:1.3}
+ .hindi .mobile-nav .language-toggle:hover{background:#e9dfc7}
+ .hindi .mobile-nav .language-label{font-size:14px;line-height:1.6}
+ .hindi .mobile-nav .language-mark{width:25px;height:21px}
+ .hindi .mobile-nav .language-toggle:focus-visible{outline-offset:-3px}
+ html[lang=en] .hindi .mobile-nav a{font-size:14px;line-height:1.6}
+ html[lang=en] .hindi .entry-names{font-size:58px;gap:10px}
+ html[lang=en] .hindi .entry-names i{font-size:26px}
+ html[lang=en] .hindi h1{font-size:clamp(62px,18vw,84px);gap:14px}
+ html[lang=en] .hindi .hero-subtitle{font-size:17px;line-height:1.8;max-width:min(245px,calc(100vw - 124px));text-wrap:balance}
+ html[lang=en] .hindi .hero .eyebrow{font-size:13px;line-height:1.9;letter-spacing:.08em;width:min(216px,calc(100vw - 144px));max-width:none;padding:0}
+ html[lang=en] .hindi .hero-date>span,html[lang=en] .hindi .hero-location{font-size:14px}
+ html[lang=en] .hindi .letter-paper h2{font-size:33px;line-height:1.3}
+ html[lang=en] .hindi .letter-greeting{font-size:20px;line-height:1.5}
+ html[lang=en] .hindi .letter-body{font-size:16px;line-height:1.95;overflow-wrap:normal}
+ html[lang=en] .hindi .letter-signature p{font-size:19px;line-height:1.8}
+ html[lang=en] .hindi .letter-top{justify-content:space-between;column-gap:8px}
+ html[lang=en] .hindi .letter-top span{max-width:calc(50% - 8px);font-size:12px}
+ html[lang=en] .hindi .letter-top>svg{display:none}
+ html[lang=en] .hindi .family-heading h2,html[lang=en] .hindi .celebration-heading h2{font-size:34px;line-height:1.3}
+ html[lang=en] .hindi .family-panel h3{font-size:29px;line-height:1.35}
+ html[lang=en] .hindi .family-panel dd{font-size:17px;line-height:1.85}
+ html[lang=en] .hindi .script-face{font-size:21px;line-height:1.6}
+ html[lang=en] .hindi .countdown-intro h2{font-size:23px;line-height:1.5}
+ html[lang=en] .hindi .countdown-intro .script-face{font-size:23px}
+ html[lang=en] .hindi .countdown strong{font-size:clamp(32px,9.5vw,44px)!important;line-height:1.4}
+ html[lang=en] .hindi .countdown span{font-size:13px;letter-spacing:.02em}
+ html[lang=en] .hindi .ceremony-script{font-size:20px;line-height:1.5;margin-bottom:7px}
+ html[lang=en] .hindi .ceremony h3,html[lang=en] .hindi .ceremony--wedding h3{font-size:40px;line-height:1.25;margin-bottom:20px}
+ html[lang=en] .hindi .ceremony-day{font-size:48px!important}
+ html[lang=en] .hindi .ceremony .event-time{font-size:24px}
+ html[lang=en] .hindi .ceremony .event-date{font-size:14px}
+ html[lang=en] .hindi .ceremony-place,html[lang=en] .hindi .ceremony-dress p{font-size:16px;line-height:1.65}
+ html[lang=en] .hindi .wish-copy h2,html[lang=en] .hindi .venue-info h2,html[lang=en] .hindi .guest-guide h2{font-size:33px;line-height:1.3}
+ html[lang=en] .hindi .wish-copy>p:not(.script-face),html[lang=en] .hindi .venue-info>p:not(.script-face){font-size:17px;line-height:1.75}
+ html[lang=en] .hindi .venue-info h3{font-size:24px;line-height:1.5}
+ html[lang=en] .hindi .blessing-message{font-size:19px;line-height:1.8}
+ html[lang=en] .hindi .calendar-copy h2{font-size:25px;line-height:1.4}
+ html[lang=en] .hindi .calendar-copy>p{font-size:16px}
+ html[lang=en] .hindi .faq summary{font-size:18px}
+ html[lang=en] .hindi .faq details p{font-size:16px;line-height:1.9}
+ html[lang=en] .hindi .hosts-grid h2{font-size:26px;line-height:1.4}
+ html[lang=en] .hindi footer .closing-wish{font-size:23px}
+ html[lang=en] .hindi .footer-couple{font-size:18px;line-height:1.8}
+}
+@media(max-height:700px) and (max-width:800px){html[lang=en] .hindi .entry-names{font-size:46px;gap:3px}html[lang=en] .hindi .person small{font-size:13px}}
+@media print{.language-toggle{display:none!important}}
+/* Honorifics introduce the couple; the names carry the footer's visual emphasis. */
+.hindi footer .footer-couple{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,28px);margin:25px auto 28px;max-width:100%}
+.footer-person{display:flex;min-width:0;flex-direction:column;align-items:center;gap:5px}
+.hindi .footer-person small{font:400 14px/1.7 var(--sans);color:#d0bd98;letter-spacing:0}
+.hindi .footer-name{font:400 clamp(28px,7vw,36px)/1.5 var(--serif);color:#f2e4c4}
+.hindi .footer-conjunction{font:400 17px/1.5 var(--serif);color:#c9ab70;align-self:flex-end;margin-bottom:10px}
+html[lang=en] .hindi .footer-person small{font-size:14px;letter-spacing:.035em}
+html[lang=en] .hindi .footer-name{font-size:clamp(26px,6.8vw,33px);line-height:1.4}
+html[lang=en] .hindi .footer-conjunction{font-style:italic;font-size:21px;margin-bottom:7px}

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Priyanka and Shiva//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Priyanka and Shiva Wedding
+BEGIN:VEVENT
+UID:priyanka-shiva-20270125@wedding.local
+DTSTAMP:20261201T151501Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Priyanka & Shiva · Haldi and Sangeet
+DESCRIPTION:Monday\, 25 January 2027\nHaldi: 10:00 AM\nSangeet: 6:00 PM\nAl
+ l times are India Standard Time (IST).
+LOCATION:Blue Mountain Country Club & Resort\, Siliguri\, West Bengal
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:priyanka-shiva-20270126@wedding.local
+DTSTAMP:20261201T151501Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Priyanka & Shiva · Wedding
+DESCRIPTION:Tuesday\, 26 January 2027\nWedding: 7:00 PM\nAll times are Indi
+ a Standard Time (IST).
+LOCATION:Blue Mountain Country Club & Resort\, Siliguri\, West Bengal
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
