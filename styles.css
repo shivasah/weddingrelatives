@@ -534,7 +534,7 @@ body.hindi{font-family:var(--sans);font-size:16px;line-height:1.9}
 }
 @media(max-height:700px) and (max-width:800px){.hindi .entry-content{padding:18px}.hindi .entry-names{font-size:36px;gap:2px}.hindi .entry-lotus{width:40px;height:30px;margin:12px auto 7px}.hindi .entry-date{margin:12px 0 16px}.hindi .seal{width:72px;height:72px;font-size:23px}.hindi .open-label{margin-top:16px}.hindi .entry-note{margin-top:10px}.hindi .person small{font-size:14px}.hindi .entry-content>.eyebrow{font-size:13px}}
 @media print{.hindi .entry,.hindi .mobile-nav,.hindi .hero-music,.hindi .art-effects,.hindi .footer-bottom,.hindi #petals,.hindi #toast{display:none!important}.hindi .reveal{opacity:1!important;transform:none!important}.hindi .ceremony{position:static!important;transform:none!important;break-inside:avoid}.hindi .family-panel{break-inside:avoid}body.hindi{overflow:visible!important}}
-/* Preserve the original English P&S monogram. */
+/* Preserve the original English S&P monogram. */
 .hindi .monogram,.hindi .seal>span,.hindi .paper-seal,.hindi .footer-monogram,.hindi .latin-monogram{font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:0}
 .hindi .monogram{font-size:32px}.hindi .monogram span{font-size:23px;padding:0 2px;font-style:italic}
 .hindi .seal>span{font-size:35px;font-weight:500}.hindi .seal-amp{font:italic 23px 'Cormorant Garamond',serif;padding:0 1px}

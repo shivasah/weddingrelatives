@@ -1,16 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Priyanka and Shiva//Wedding Invitation//HI
+PRODID:-//Shiva and Priyanka//Wedding Invitation//HI
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:प्रियंका एवं शिवा का शु
+X-WR-CALNAME:शिवा एवं प्रियंका का शु
  भ विवाह
 BEGIN:VEVENT
 UID:priyanka-shiva-20270125@wedding.local
-DTSTAMP:20261201T151501Z
+DTSTAMP:20261202T143113Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:प्रियंका एवं शिवा · हल्दी 
+SUMMARY:शिवा एवं प्रियंका · हल्दी 
  और संगीत
 DESCRIPTION:25 जनवरी 2027\, सोमवार\nहल्दी: 
  प्रातः 10:00 बजे\nसंगीत: सायं 6:00 ब
@@ -23,10 +23,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:priyanka-shiva-20270126@wedding.local
-DTSTAMP:20261201T151501Z
+DTSTAMP:20261202T143113Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:प्रियंका एवं शिवा · शुभ वि
+SUMMARY:शिवा एवं प्रियंका · शुभ वि
  वाह
 DESCRIPTION:26 जनवरी 2027\, मंगलवार\nशुभ व
  िवाह: सायं 7:00 बजे\nसमय भारतीय 
